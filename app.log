@@ -1,0 +1,40 @@
+[2026-11-27 12:59:04] [INFO] [csdi_loader]: CSDI file not found; generating empirical HK Wan Chai network.
+[2026-11-27 12:59:04] [INFO] [build_dataset]: Generated raw corpus with 40 samples (10 per class).
+[2026-11-27 12:59:04] [INFO] [build_dataset]: Splits prepared: Train=28, Val=6, Test=6. Scaler: mean=0.001042, std=0.103590
+[2026-11-27 12:59:04] [INFO] [csdi_loader]: Exported topology with 45 nodes and 75 pipes to data/network_topology.json
+[2026-11-27 12:59:04] [INFO] [build_dataset]: Exported HDF5 dataset to data/sample_dataset.h5 and metadata to data/dataset_metadata.csv
+[2026-11-27 12:59:40] [INFO] [csdi_loader]: CSDI file not found; generating empirical HK Wan Chai network.
+[2026-11-27 12:59:41] [INFO] [build_dataset]: Generated raw corpus with 2000 samples (500 per class).
+[2026-11-27 12:59:42] [INFO] [build_dataset]: Splits prepared: Train=1400, Val=300, Test=300. Scaler: mean=0.001051, std=0.101720
+[2026-11-27 12:59:43] [INFO] [csdi_loader]: Exported topology with 45 nodes and 75 pipes to data/network_topology.json
+[2026-11-27 12:59:43] [INFO] [build_dataset]: Exported HDF5 dataset to data/dataset.h5 and metadata to data/dataset_metadata.csv
+[2026-11-27 12:59:55] [INFO] [train]: Training MultiTaskSewerCNN on device: cpu
+[2026-11-27 13:00:12] [INFO] [train]: Epoch [01/15] - Train Loss: 9.1135 | Val Macro F1: 18.43% | Val Dist MAE: 11.651 m
+[2026-11-27 13:00:12] [INFO] [train]:  Saved new best model checkpoint to weights\best_model.pt
+[2026-11-27 13:00:27] [INFO] [train]: Epoch [02/15] - Train Loss: 6.7976 | Val Macro F1: 15.71% | Val Dist MAE: 11.054 m
+[2026-11-27 13:00:27] [INFO] [train]:  Saved new best model checkpoint to weights\best_model.pt
+[2026-11-27 13:00:42] [INFO] [train]: Epoch [03/15] - Train Loss: 6.6787 | Val Macro F1: 18.23% | Val Dist MAE: 10.893 m
+[2026-11-27 13:00:42] [INFO] [train]:  Saved new best model checkpoint to weights\best_model.pt
+[2026-11-27 13:00:57] [INFO] [train]: Epoch [04/15] - Train Loss: 6.6528 | Val Macro F1: 16.18% | Val Dist MAE: 10.945 m
+[2026-11-27 13:01:12] [INFO] [train]: Epoch [05/15] - Train Loss: 6.6002 | Val Macro F1: 19.89% | Val Dist MAE: 10.861 m
+[2026-11-27 13:01:12] [INFO] [train]:  Saved new best model checkpoint to weights\best_model.pt
+[2026-11-27 13:01:27] [INFO] [train]: Epoch [06/15] - Train Loss: 6.5618 | Val Macro F1: 16.43% | Val Dist MAE: 10.915 m
+[2026-11-27 13:01:42] [INFO] [train]: Epoch [07/15] - Train Loss: 6.6098 | Val Macro F1: 16.47% | Val Dist MAE: 10.848 m
+[2026-11-27 13:01:58] [INFO] [train]: Epoch [08/15] - Train Loss: 6.5790 | Val Macro F1: 18.93% | Val Dist MAE: 10.715 m
+[2026-11-27 13:02:13] [INFO] [train]: Epoch [09/15] - Train Loss: 6.5311 | Val Macro F1: 26.73% | Val Dist MAE: 10.727 m
+[2026-11-27 13:02:13] [INFO] [train]:  Saved new best model checkpoint to weights\best_model.pt
+[2026-11-27 13:02:40] [INFO] [train]: Epoch [10/15] - Train Loss: 6.5350 | Val Macro F1: 25.52% | Val Dist MAE: 10.881 m
+[2026-11-27 13:03:01] [INFO] [train]: Epoch [11/15] - Train Loss: 6.4477 | Val Macro F1: 20.49% | Val Dist MAE: 10.664 m
+[2026-11-27 13:03:16] [INFO] [train]: Epoch [12/15] - Train Loss: 6.5075 | Val Macro F1: 25.32% | Val Dist MAE: 10.649 m
+[2026-11-27 13:03:31] [INFO] [train]: Epoch [13/15] - Train Loss: 6.4564 | Val Macro F1: 24.56% | Val Dist MAE: 10.623 m
+[2026-11-27 13:03:46] [INFO] [train]: Epoch [14/15] - Train Loss: 6.4406 | Val Macro F1: 24.36% | Val Dist MAE: 10.486 m
+[2026-11-27 13:04:01] [INFO] [train]: Epoch [15/15] - Train Loss: 6.4039 | Val Macro F1: 25.05% | Val Dist MAE: 10.537 m
+[2026-11-27 13:07:16] [INFO] [csdi_loader]: CSDI file not found; generating empirical HK Wan Chai network.
+[2026-11-27 13:07:16] [INFO] [api_server]: Loading PyTorchSewerPredictor from weights\best_model.pt
+[2026-11-27 13:07:16] [INFO] [inference]: Loaded MultiTaskSewerCNN weights from weights\best_model.pt
+[2026-11-27 13:25:07] [INFO] [csdi_loader]: CSDI file not found; generating empirical HK Wan Chai network.
+[2026-11-27 13:25:07] [INFO] [api_server]: Loading PyTorchSewerPredictor from weights\best_model.pt
+[2026-11-27 13:25:07] [INFO] [inference]: Loaded MultiTaskSewerCNN weights from weights\best_model.pt
+[2026-11-27 13:30:44] [INFO] [csdi_loader]: CSDI file not found; generating empirical HK Wan Chai network.
+[2026-11-27 13:30:44] [INFO] [api_server]: Loading PyTorchSewerPredictor from weights\best_model.pt
+[2026-11-27 13:30:44] [INFO] [inference]: Loaded MultiTaskSewerCNN weights from weights\best_model.pt
